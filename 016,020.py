@@ -41,7 +41,7 @@ st.subheader("แบบฟอร์มเช็คชื่อ")
 name = st.text_input("ชื่อผู้เรียน")
 subject = st.selectbox(
     "เลือกวิชา",
-    ["sciene","computer","art"]
+    ["science","computer","art"]
 )
 time = st.text_input(
     "กรอกเวลา",
