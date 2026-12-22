@@ -38,7 +38,7 @@ st.divider()
 
 #แบบฟอร์มวิชา
 st.subheader("แบบฟอร์มเช็คชื่อ")
-name = st.text_input("ชื่อวิชา")
+name = st.text_input("ชื่อผู้เรียน")
 subject = st.selectbox(
     "เลือกวิชา",
     ["sciene","computer","art"]
@@ -58,12 +58,12 @@ if st.button("ยืนยันการเข้าเรียน"):
   else:
     st.success("เช็คชื่อเรียบร้อยแล้ว!")
 
-    st.subheader("สรุปคำสั่งซื้อ")
+    st.subheader("เวลาเข้าเรียน")
 
     st.write("ชื่อผู้เรียน:",name)
     st.write("ประเภทวิชา:",subject)
     st.write("จำนวน:",time,"ชั่วโมง")
 
 
-    st.success(f"ยอดชั่วโมง{total: }ชั่วโมง")
+    st.success(f"ยอดชั่วโมง{total:time }ชั่วโมง")
 st.caption("ระบบเช็คชื่อออนไลน์")
