@@ -43,11 +43,9 @@ subject = st.selectbox(
     "เลือกวิชา",
     ["sciene","computer","art"]
 )
-time = st.number_input(
+time = st.text_input(
     "กรอกเวลา",
-    min_value =1,
-    max_value =8,
-    value =1
+    placeholder="กรอกตัวเลข"
 )
 
 
@@ -56,7 +54,7 @@ if st.button("ยืนยันการเข้าเรียน"):
   if name == " ":
     st.error("กรุณากรอกชื่อผู้เรียน")
   else:
-    total = time
+    total = int(time)
       
     st.success("เช็คชื่อเรียบร้อยแล้ว!")
 
