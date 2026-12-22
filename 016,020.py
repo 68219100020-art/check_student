@@ -44,7 +44,7 @@ subject = st.selectbox(
     ["science","computer","art"]
 )
 time = st.text_input(
-    "กรอกจำนวนชั่วโมงที่",
+    "กรอกจำนวนชั่วโมงที่เรียน",
     placeholder="กรอกตัวเลข"
 )
 
