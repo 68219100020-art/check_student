@@ -14,7 +14,7 @@ subject = {
 }
 
 #แสดงหัวข้อเว็บไซต์
-st.title("📝ระบบเช็คชื่ออนไลน์")
+st.title("📝ระบบเช็คชื่อออนไลน์")
 st.write("ระบบเช็คชื่อออนไลน์")
 
 st.divider()
@@ -44,7 +44,7 @@ subject = st.selectbox(
     ["science","computer","art"]
 )
 time = st.text_input(
-    "กรอกเวลา",
+    "กรอกจำนวนชั่วโมงที่",
     placeholder="กรอกตัวเลข"
 )
 
