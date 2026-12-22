@@ -65,5 +65,5 @@ if st.button("ยืนยันการเข้าเรียน"):
     st.write("จำนวน:",time,"ชั่วโมง")
 
 
-    st.success(f"ยอดชั่วโมง{total:,}ชั่วโมง")
+    st.success(f"ยอดชั่วโมง{total: }ชั่วโมง")
 st.caption("ระบบเช็คชื่อออนไลน์")
