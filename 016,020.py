@@ -8,7 +8,7 @@ st.set_page_config(
 
 #กำหนด=วิชา
 subject = {
-    "sciene",
+    "science",
     "computer",
     "art"
 }
@@ -23,7 +23,7 @@ st.divider()
 st.subheader("ชื่อวิชา")
 col1, col2, col3 = st.columns(3)
 with col1:
-  st.info("sciene")
+  st.info("science")
 
 
 with col2:
@@ -56,6 +56,8 @@ if st.button("ยืนยันการเข้าเรียน"):
   if name == " ":
     st.error("กรุณากรอกชื่อผู้เรียน")
   else:
+    total = time
+      
     st.success("เช็คชื่อเรียบร้อยแล้ว!")
 
     st.subheader("เวลาเข้าเรียน")
@@ -65,5 +67,5 @@ if st.button("ยืนยันการเข้าเรียน"):
     st.write("จำนวน:",time,"ชั่วโมง")
 
 
-    st.success(f"ยอดชั่วโมง{total:time }ชั่วโมง")
+    st.success(f"ยอดชั่วโมง{total}ชั่วโมง")
 st.caption("ระบบเช็คชื่อออนไลน์")
